@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: franchise-backend
+  data:
+    mongodb:
+      uri: ${MONGODB_URI:mongodb://root:root@localhost:27017/franchise_db?authSource=admin}
+
+server:
+  port: 8080
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
